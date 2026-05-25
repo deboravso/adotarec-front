@@ -1,0 +1,131 @@
+.card-form {
+    width: min(92%, 700px);
+    background-color: #f5f5f5;
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.card-form h1 {
+    color: #0a6ea8;
+    margin-bottom: 24px;
+    font-size: clamp(1.8rem, 4vw, 2.2rem);
+    text-align: center;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.form-grid input {
+    width: 100%;
+    height: 52px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 0 14px;
+    outline: none;
+    font-size: 15px;
+    background-color: white;
+    box-sizing: border-box;
+    transition: 0.2s;
+}
+
+.form-grid input:focus {
+    border-color: #0a6ea8;
+    box-shadow: 0 0 0 3px rgba(10, 110, 168, 0.15);
+}
+
+.form-grid button {
+    grid-column: span 2;
+    height: 52px;
+    border: 2px solid #ff6b00;
+    background-color: transparent;
+    color: #ff6b00;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.form-grid button:hover {
+    background-color: #ff6b00;
+    color: white;
+}
+
+.password-input {
+    position: relative;
+    width: 100%;
+}
+
+.password-input input {
+    width: 100%;
+    height: 52px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 0 50px 0 14px;
+    outline: none;
+    font-size: 15px;
+    background-color: white;
+    box-sizing: border-box;
+    transition: 0.2s;
+}
+
+.password-input input:focus {
+    border-color: #0a6ea8;
+    box-shadow: 0 0 0 3px rgba(10, 110, 168, 0.15);
+}
+
+.eye-button {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none !important;
+    outline: none;
+    background: none !important;
+    box-shadow: none !important;
+    padding: 0;
+    margin: 0;
+    width: auto !important;
+    height: auto !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff6b00;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.erro-texto {
+    color: red;
+    font-size: 14px;
+    text-align: center;
+    grid-column: span 2;
+}
+
+.sucesso-texto {
+    color: green;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+@media (max-width: 700px) {
+
+    .card-form {
+        padding: 24px 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid button {
+        grid-column: span 1;
+    }
+}

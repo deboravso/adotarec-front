@@ -1,0 +1,40 @@
+.adocao-page{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f3f3f3;
+}
+
+.adocao-container{
+    width: 100%;
+    padding: clamp(30px, 5vw, 60px) clamp(20px, 6vw, 80px);
+    box-sizing: border-box;
+}
+
+.adocao-title{
+    color: #0a6ea8;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: bold;
+    margin-bottom: clamp(25px, 4vw, 50px);
+    text-align: left;
+}
+
+.pets-grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(20px, 3vw, 40px);
+    justify-content: left;
+}
+
+@media (max-width: 768px){
+    .adocao-container{
+        padding: 40px 18px;
+    }
+
+    .adocao-title{
+        margin-bottom: 30px;
+    }
+
+    .pets-grid{
+        gap: 20px;
+    }
+}

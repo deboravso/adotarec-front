@@ -1,0 +1,22 @@
+.cadastroProtetor-page{
+    width: 100%;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        to bottom,
+        #8bb8d3 0%,
+        #8bb8d3 42%,
+        #f3f3f3 42%,
+        #f3f3f3 100%
+    );
+}
+
+.cadastroProtetor-section{
+    width: 100%;
+    min-height: calc(100vh - 90px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
