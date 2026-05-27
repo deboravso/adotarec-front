@@ -1,3 +1,15 @@
+.add-pet-page {
+    width: 100%;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        to bottom,
+        #8bb8d3 0%,
+        #8bb8d3 42%,
+        #f3f3f3 42%,
+        #f3f3f3 100%
+    );
+   } 
 .add-pet-page{
     width: 100%;
     min-height: 100vh;

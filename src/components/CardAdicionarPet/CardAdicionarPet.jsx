@@ -373,15 +373,12 @@ const CardAdicionarPet = () => {
             </form>
 
             <div className="pets-grid">
-
                 {
                     pets.map((pet, index) => (
-
                         <CardPet
                             key={index}
                             pet={pet}
                         />
-
                     ))
                 }
 
