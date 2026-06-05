@@ -295,39 +295,15 @@ const CardAdicionarPet = () => {
                         </option>
                     </select>
 
-                    <select
-                        value={idade}
-                        onChange={(e) =>
-                            setIdade(e.target.value)
-                        }
-                    >
-
-                        <option value="">
-                            Idade aproximada
-                        </option>
-
-                        <option>
-                            Filhote
-                        </option>
-
-                        <option>
-                            1 ano
-                        </option>
-
-                        <option>
-                            2 anos
-                        </option>
-
-                        <option>
-                            3 anos
-                        </option>
-
-                        <option>
-                            4+ anos
-                        </option>
-
-                    </select>
-
+                    <input
+                       type="text"
+                       placeholder="Idade aproximada"
+                       value={idade}
+                       maxLength={20}
+                       onChange={(e) =>
+                           setIdade(e.target.value)
+                       }
+                    />
                     <input
                         type="text"
                         placeholder="Responsável pelo pet"

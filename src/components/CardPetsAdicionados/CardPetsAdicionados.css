@@ -1,0 +1,120 @@
+.card-pets-adicionados {
+    width: 100%;
+    max-width: 900px;
+}
+
+.card-pets-titulo {
+    color: #0a6ea8;
+    font-size: 1.9rem;
+    font-weight: 750;
+    margin-bottom: 30px;
+}
+
+.pets-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.pet-card {
+    width: 320px;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.pet-foto {
+    width: 100%;
+    height: 160px;
+    overflow: hidden;
+}
+
+.pet-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pet-foto-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: #e0e0e0;
+}
+
+.btn-remover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background-color: #cc0000;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-remover:hover {
+    background-color: #aa0000;
+}
+
+.pet-card-adicionar {
+    width: 320px;
+    height: 259px; /* ajuste até ficar igual ao card do pet */
+    border: 2px dashed #ff6b00;
+    background-color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow: none;
+}
+
+.pet-card-adicionar:hover {
+    background-color: #fff3ec;
+}
+
+.btn-adicionar-novo {
+    font-size: 3rem;
+    color: #ff6b00;
+    line-height: 1;
+}
+
+@media (max-width: 768px) {
+    .pets-grid {
+        justify-content: center;
+    }
+
+    .pet-card,
+    .pet-card-adicionar {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .pet-card-adicionar {
+        height: 200px;
+    }
+
+    .card-pets-titulo {
+        font-size: 1.4rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .pet-card,
+    .pet-card-adicionar {
+        width: 100%;
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,17 @@
+.pets-adicionados-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f3f3f3;
+}
+
+.pets-adicionados-container {
+    width: 100%;
+    padding: clamp(30px, 5vw, 60px) clamp(20px, 6vw, 80px);
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .pets-adicionados-container {
+        padding: 40px 18px;
+    }
+}

@@ -106,6 +106,22 @@
     height: 2px;
     background: #FF751F;
     border-radius: 2px;
+} 
+
+.btn-sair {
+    background-color: transparent;
+    border: 2px solid #FF751F;
+    color: #FF751F;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-sair:hover {
+    background: rgba(255, 117, 31,100);
+    color:white
 }
 
 @media (max-width: 768px) {

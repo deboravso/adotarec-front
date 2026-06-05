@@ -47,8 +47,7 @@
 }
 
 .btn-login,
-.btn-register,
-.btn-google {
+.btn-register {
     min-height: 50px;
     min-width: 120px;
     border-radius: 8px;
@@ -79,43 +78,6 @@
 .btn-register:hover {
     background: #ff6b00;
     color: white;
-}
-
-.btn-google {
-    width: 100%;
-    border: 2px solid #ff6b00;
-    background-color: white;
-    color: #ff6b00;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    margin-top: 8px;
-}
-
-.btn-google:hover {
-    background: #ff6b00;
-    color: white;
-}
-.password-input{
-    position: relative;
-    width: 100%;
-}
-
-.password-input input{
-    width: 100%;
-}
-
-.eye-button{
-    position: absolute;
-    right: 14px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: none;
-    border: none;
-    color: #ff6b00;
-    font-size: 20px;
-    cursor: pointer;
 }
 
 .erro-texto {

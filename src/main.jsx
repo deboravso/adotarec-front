@@ -12,6 +12,7 @@ import Cadastro from './pages/Cadastro'
 import Recuperar from './pages/Recuperar'
 import CadastroONG from './pages/CadastroONG'
 import CadastroProtetor from './pages/CadastroProtetor'
+import PetsAdicionados from './pages/PetsAdicionados'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -35,6 +36,8 @@ createRoot(document.getElementById('root')).render(
         <Route path="/cadastro/ong" element={<CadastroONG />} />
 
         <Route path="/cadastro/protetor" element={<CadastroProtetor />} />
+
+        <Route path="/pets-adicionados" element={<PetsAdicionados />} />
 
       </Routes>
 

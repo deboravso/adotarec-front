@@ -41,25 +41,3 @@
 .btn-cadastro:hover {
     background: rgba(255, 117, 31,0.5);
 }
-
-.btn-google-cadastro{
-    width: 100%;
-    min-height: 50px;
-    border-radius: 8px;
-    border: 2px solid #ff6b00;
-    background-color: white;
-    color: #ff6b00;
-    font-size: clamp(14px, 2vw, 16px);
-    font-weight: bold;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.btn-google-cadastro:hover {
-    background: #ff6b00;
-    color: white;
-}
